@@ -16,6 +16,20 @@
   },
   {
    "style": "Premiers pas",
+   "nom": "Grosse caisse sur les quatre temps",
+   "niveau": 1,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 1,
+   "texte": "Joue la grosse caisse sur chaque temps, avec la caisse claire sur 2 et 4. Garde les trois membres ensemble.",
+   "voix": {
+    "hh": "x.x.x.x.",
+    "sn": "..x...x.",
+    "bd": "x.x.x.x."
+   }
+  },
+  {
+   "style": "Premiers pas",
    "nom": "Croches à la charleston",
    "niveau": 1,
    "tempo": 70,
@@ -71,6 +85,90 @@
   },
   {
    "style": "Rock",
+   "nom": "Grosse caisse sur 4-et",
+   "niveau": 1,
+   "tempo": 70,
+   "pas": 4,
+   "mesures": 1,
+   "texte": "Le groove de base, avec une grosse caisse de plus sur le dernier « et » : elle relance la mesure.",
+   "voix": {
+    "hh": "x.x.x.x.x.x.x.x.",
+    "bd": "x.......x.....x.",
+    "sn": "....a.......a..."
+   }
+  },
+  {
+   "style": "Rock",
+   "nom": "Charleston en noires",
+   "niveau": 1,
+   "tempo": 70,
+   "pas": 4,
+   "mesures": 1,
+   "texte": "La charleston ne joue que les temps ; la grosse caisse se glisse entre eux, sur 1-et et 4-et.",
+   "voix": {
+    "hh": "x...x...x...x...",
+    "bd": "x.x.....x.....x.",
+    "sn": "....a.......a..."
+   }
+  },
+  {
+   "style": "Rock",
+   "nom": "Paires de grosse caisse",
+   "niveau": 1,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 1,
+   "texte": "Joue les paires sur 1 et 1-et, puis 3-et et 4. Garde la charleston en noires et la caisse claire sur 2 et 4.",
+   "voix": {
+    "hh": "x.x.x.x.",
+    "sn": "..x...x.",
+    "bd": "xx...xx."
+   }
+  },
+  {
+   "style": "Rock",
+   "nom": "Paires et relance du pied",
+   "niveau": 1,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 1,
+   "texte": "Joue la grosse caisse sur 1, 1-et, 2, puis 4 et 4-et. Garde la main droite en noires.",
+   "voix": {
+    "hh": "x.x.x.x.",
+    "sn": "..x...x.",
+    "bd": "xxx...xx"
+   }
+  },
+  {
+   "style": "Rock",
+   "nom": "Relance, charleston en croches",
+   "niveau": 1,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 1,
+   "texte": "Reprends la grosse caisse précédente et joue les croches à la charleston. Garde le 4-et léger pour revenir au 1.",
+   "voix": {
+    "hh": "xxxxxxxx",
+    "sn": "..x...x.",
+    "bd": "xxx...xx"
+   }
+  },
+  {
+   "style": "Rock",
+   "nom": "Deux mesures de grosse caisse",
+   "niveau": 2,
+   "tempo": 65,
+   "pas": 2,
+   "mesures": 2,
+   "texte": "Joue la relance dans la première mesure, puis les paires sur 1 et 3-et dans la seconde. La caisse claire et la charleston ne bougent pas.",
+   "voix": {
+    "hh": "xxxxxxxxxxxxxxxx",
+    "sn": "..x...x...x...x.",
+    "bd": "xxx...xxxx...xx."
+   }
+  },
+  {
+   "style": "Rock",
    "nom": "Grosse caisse sur 2-et",
    "niveau": 2,
    "tempo": 80,
@@ -114,48 +212,6 @@
   },
   {
    "style": "Rock",
-   "nom": "Tom basse en croches",
-   "niveau": 2,
-   "tempo": 80,
-   "pas": 2,
-   "mesures": 1,
-   "texte": "La main droite quitte la charleston pour le tom basse : un son plus sourd.",
-   "voix": {
-    "t3": "xxxxxxxx",
-    "sn": "..x...x.",
-    "bd": "x...x..."
-   }
-  },
-  {
-   "style": "Rock",
-   "nom": "Grosse caisse sur 4-et",
-   "niveau": 1,
-   "tempo": 70,
-   "pas": 4,
-   "mesures": 1,
-   "texte": "Le groove de base, avec une grosse caisse de plus sur le dernier « et » : elle relance la mesure.",
-   "voix": {
-    "hh": "x.x.x.x.x.x.x.x.",
-    "bd": "x.......x.....x.",
-    "sn": "....a.......a..."
-   }
-  },
-  {
-   "style": "Rock",
-   "nom": "Charleston en noires",
-   "niveau": 1,
-   "tempo": 70,
-   "pas": 4,
-   "mesures": 1,
-   "texte": "La charleston ne joue que les temps ; la grosse caisse se glisse entre eux, sur 1-et et 4-et.",
-   "voix": {
-    "hh": "x...x...x...x...",
-    "bd": "x.x.....x.....x.",
-    "sn": "....a.......a..."
-   }
-  },
-  {
-   "style": "Rock",
    "nom": "Charleston entre les temps",
    "niveau": 2,
    "tempo": 65,
@@ -180,6 +236,84 @@
     "hh": "x.x.x.o.x.x.x.x.",
     "bd": "x.......x.....x.",
     "sn": "....a.......a..."
+   }
+  },
+  {
+   "style": "Rock",
+   "nom": "Tom basse en croches",
+   "niveau": 2,
+   "tempo": 80,
+   "pas": 2,
+   "mesures": 1,
+   "texte": "La main droite quitte la charleston pour le tom basse : un son plus sourd.",
+   "voix": {
+    "t3": "xxxxxxxx",
+    "sn": "..x...x.",
+    "bd": "x...x..."
+   }
+  },
+  {
+   "style": "Rock",
+   "nom": "Tom basse et charleston par demi-mesure",
+   "niveau": 2,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 1,
+   "texte": "Joue les quatre premières croches au tom basse, puis les quatre suivantes à la charleston. La caisse claire et la grosse caisse restent en place.",
+   "voix": {
+    "sn": "..x...x.",
+    "bd": "x...x...",
+    "t3": "xxxx....",
+    "hh": "....xxxx"
+   }
+  },
+  {
+   "style": "Rock",
+   "nom": "Tom basse et charleston en réponse",
+   "niveau": 2,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 1,
+   "texte": "Alterne un temps au tom basse et un temps à la charleston, toujours avec la main droite. Anticipe les déplacements.",
+   "voix": {
+    "sn": "..x...x.",
+    "bd": "x...x...",
+    "t3": "xx..xx..",
+    "hh": "..xx..xx"
+   }
+  },
+  {
+   "style": "Rock",
+   "nom": "Crash puis tom 1",
+   "niveau": 2,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 1,
+   "texte": "Frappe la crash avec la grosse caisse sur 1, puis le tom 1 sur 1-et. Reprends ensuite l’alternance charleston et tom basse.",
+   "voix": {
+    "sn": "..x...x.",
+    "bd": "x...x...",
+    "cr": "x.......",
+    "t1": ".x......",
+    "t3": "....xx..",
+    "hh": "..xx..xx"
+   }
+  },
+  {
+   "style": "Rock",
+   "nom": "Fûts et cymbales sur deux mesures",
+   "niveau": 3,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 2,
+   "texte": "Joue la phrase avec crash, puis reviens au tom basse et à la charleston par demi-mesure. Garde la caisse claire sur 2 et 4.",
+   "voix": {
+    "sn": "..x...x...x...x.",
+    "bd": "x...x...x...x...",
+    "cr": "x...............",
+    "t1": ".x..............",
+    "t3": "....xx..xxxx....",
+    "hh": "..xx..xx....xxxx"
    }
   },
   {
@@ -424,6 +558,81 @@
   },
   {
    "style": "Ride et pied gauche",
+   "nom": "Ride, pied gauche sur 1 et 3",
+   "niveau": 3,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 1,
+   "texte": "Ferme la charleston au pied sur 1 et 3 tout en jouant la ride en croches. Ne déplace pas la caisse claire.",
+   "voix": {
+    "rd": "xxxxxxxx",
+    "sn": "..x...x.",
+    "bd": "x...x...",
+    "hp": "x...x..."
+   }
+  },
+  {
+   "style": "Ride et pied gauche",
+   "nom": "Ride, pied gauche à contretemps",
+   "niveau": 3,
+   "tempo": 55,
+   "pas": 2,
+   "mesures": 1,
+   "texte": "Ferme la charleston sur chaque « et » pendant que la ride joue les croches. Garde les pieds indépendants.",
+   "voix": {
+    "rd": "xxxxxxxx",
+    "sn": "..x...x.",
+    "bd": "x...x...",
+    "hp": ".x.x.x.x"
+   }
+  },
+  {
+   "style": "Ride et pied gauche",
+   "nom": "Ride, pieds en contrepoint",
+   "niveau": 4,
+   "tempo": 55,
+   "pas": 2,
+   "mesures": 1,
+   "texte": "Joue les paires de grosse caisse sur 1 et 3, avec les fermetures à contretemps. Ne laisse pas les pieds se tirer l’un l’autre.",
+   "voix": {
+    "rd": "xxxxxxxx",
+    "sn": "..x...x.",
+    "bd": "xx..xx..",
+    "hp": ".x.x.x.x"
+   }
+  },
+  {
+   "style": "Ride et pied gauche",
+   "nom": "Ride, grosse caisse avant la caisse claire",
+   "niveau": 4,
+   "tempo": 55,
+   "pas": 4,
+   "mesures": 1,
+   "texte": "Place la grosse caisse sur 1, 1-a, 3 et 3-a. Le pied gauche ferme toujours sur les « et ».",
+   "voix": {
+    "rd": "x.x.x.x.x.x.x.x.",
+    "sn": "....x.......x...",
+    "bd": "x..x....x..x....",
+    "hp": "..x...x...x...x."
+   }
+  },
+  {
+   "style": "Ride et pied gauche",
+   "nom": "Ride, pieds mobiles sur deux mesures",
+   "niveau": 4,
+   "tempo": 55,
+   "pas": 4,
+   "mesures": 2,
+   "texte": "Garde la ride et le pied gauche réguliers pendant les deux mesures. Seule la grosse caisse change de placement.",
+   "voix": {
+    "rd": "x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.",
+    "sn": "....x.......x.......x.......x...",
+    "hp": "..x...x...x...x...x...x...x...x.",
+    "bd": "x..x....x..x....x.x.....x.x....."
+   }
+  },
+  {
+   "style": "Ride et pied gauche",
    "nom": "Ride et grosse caisse en doubles",
    "niveau": 4,
    "tempo": 60,
@@ -463,6 +672,90 @@
     "hh": "x.x.x.x.x.x.x.x.",
     "sn": "....a.g..g..a...",
     "bd": "x.x.......x....."
+   }
+  },
+  {
+   "style": "Funk",
+   "nom": "Fantômes en appel",
+   "niveau": 3,
+   "tempo": 60,
+   "pas": 4,
+   "mesures": 1,
+   "texte": "Joue les notes fantômes sur 1-et, 2-a et 3-et, très basses. Les accents sur 2 et 4 restent nets.",
+   "voix": {
+    "hh": "x.x.x.x.x.x.x.x.",
+    "sn": "..g.a..g..g.a...",
+    "bd": "x.....x.x......."
+   }
+  },
+  {
+   "style": "Funk",
+   "nom": "Fantômes après les appuis",
+   "niveau": 3,
+   "tempo": 60,
+   "pas": 4,
+   "mesures": 1,
+   "texte": "Sur 2 et 4, joue un accent suivi de deux notes fantômes, sur le « e » et le « a ». Laisse la charleston en croches.",
+   "voix": {
+    "hh": "x.x.x.x.x.x.x.x.",
+    "sn": "....ag.g....ag.g",
+    "bd": "x.....x.x......."
+   }
+  },
+  {
+   "style": "Funk",
+   "nom": "Fantômes en levée et en réponse",
+   "niveau": 3,
+   "tempo": 60,
+   "pas": 4,
+   "mesures": 1,
+   "texte": "Joue une note fantôme juste avant 2 et 4, puis sur leur « et ». Ne confonds pas le volume des fantômes et des accents.",
+   "voix": {
+    "hh": "x.x.x.x.x.x.x.x.",
+    "sn": "...ga.g....ga.g.",
+    "bd": "x.....x.x......."
+   }
+  },
+  {
+   "style": "Funk",
+   "nom": "Charleston accentuée et fantômes",
+   "niveau": 4,
+   "tempo": 60,
+   "pas": 4,
+   "mesures": 1,
+   "texte": "Marque les temps à la charleston sans modifier la caisse claire. Les notes fantômes doivent rester très légères.",
+   "voix": {
+    "hh": "a.x.a.x.a.x.a.x.",
+    "sn": "...ga.g....ga.g.",
+    "bd": "x.....x.x......."
+   }
+  },
+  {
+   "style": "Funk",
+   "nom": "Charleston en doubles et accents",
+   "niveau": 4,
+   "tempo": 55,
+   "pas": 4,
+   "mesures": 1,
+   "texte": "Joue les doubles croches à la charleston d’une main. Garde les accents sur les temps et les notes fantômes douces.",
+   "voix": {
+    "hh": "axxxaxxxaxxxaxxx",
+    "sn": "...ga.g....ga.g.",
+    "bd": "x.....x.x......."
+   }
+  },
+  {
+   "style": "Funk",
+   "nom": "Funk sur deux mesures",
+   "niveau": 4,
+   "tempo": 55,
+   "pas": 4,
+   "mesures": 2,
+   "texte": "Garde les doubles croches accentuées à la charleston et alterne les deux figures de caisse claire. Évite de durcir les épaules.",
+   "voix": {
+    "hh": "axxxaxxxaxxxaxxxaxxxaxxxaxxxaxxx",
+    "bd": "x.....x.x.......x.....x.x.......",
+    "sn": "...ga.g....ga.g.....ag.g....ag.g"
    }
   },
   {
@@ -677,6 +970,114 @@
   },
   {
    "style": "Fills",
+   "nom": "Deux noires pour annoncer le retour",
+   "niveau": 1,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 2,
+   "texte": "Joue une mesure de groove, puis remplace 3 et 4 par deux noires à la caisse claire. Reviens à la charleston sur le 1.",
+   "voix": {
+    "hh": "x.x.x.x.x.x.....",
+    "bd": "x...x...x.......",
+    "sn": "..x...x...x.x.x."
+   }
+  },
+  {
+   "style": "Fills",
+   "nom": "Quatre croches après deux temps",
+   "niveau": 2,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 2,
+   "texte": "Joue quatre croches en alternant les mains sur 3 et 4. Ne précipite pas le retour au groove.",
+   "voix": {
+    "hh": "x.x.x.x.x.x.....",
+    "bd": "x...x...x.......",
+    "sn": "..x...x...x.xxxx"
+   }
+  },
+  {
+   "style": "Fills",
+   "nom": "Caisse claire et tom basse en alternance",
+   "niveau": 2,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 2,
+   "texte": "Alterne caisse claire et tom basse pendant le fill, main gauche sur la caisse claire et main droite sur le tom basse. Reprends la charleston au 1.",
+   "voix": {
+    "hh": "x.x.x.x.x.x.....",
+    "bd": "x...x...x.......",
+    "sn": "..x...x...x.x.x.",
+    "t3": ".............x.x"
+   }
+  },
+  {
+   "style": "Fills",
+   "nom": "Fill en croches sur les toms",
+   "niveau": 2,
+   "tempo": 80,
+   "pas": 2,
+   "mesures": 2,
+   "texte": "Caisse claire, tom 1, tom 2, tom basse sur les temps 3 et 4.",
+   "voix": {
+    "cr": "x...............",
+    "hh": ".xxxxxxxxxxx....",
+    "sn": "..x...x...x.x...",
+    "t1": ".............x..",
+    "t2": "..............x.",
+    "t3": "...............x",
+    "bd": "x...x...x......."
+   }
+  },
+  {
+   "style": "Fills",
+   "nom": "Une mesure de réponse entre les fûts",
+   "niveau": 3,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 2,
+   "texte": "Joue une mesure de groove puis huit croches en alternant caisse claire et tom basse. Prépare le retour à la charleston sans croiser les bras.",
+   "voix": {
+    "hh": "x.x.x.x.........",
+    "bd": "x...x...........",
+    "sn": "..x...x.x.x.x.x.",
+    "t3": ".........x.x.x.x"
+   }
+  },
+  {
+   "style": "Fills",
+   "nom": "Une mesure de réponse accentuée",
+   "niveau": 3,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 2,
+   "texte": "Alterne caisse claire et tom basse pendant une mesure entière, en accentuant le tom basse sur 2-et et 4-et. Garde le retour sur le 1 précis.",
+   "voix": {
+    "hh": "x.x.x.x.........",
+    "bd": "x...x...........",
+    "sn": "..x...x.x.x.x.x.",
+    "t3": ".........x.a.x.a"
+   }
+  },
+  {
+   "style": "Fills",
+   "nom": "Fill en croches sur une mesure",
+   "niveau": 3,
+   "tempo": 60,
+   "pas": 2,
+   "mesures": 2,
+   "texte": "Une mesure de groove, puis une mesure entière de fill en croches, deux coups par élément.",
+   "voix": {
+    "hh": "xxxxxxxx........",
+    "bd": "x...x...........",
+    "sn": "..a...a.ax......",
+    "t1": "..........xx....",
+    "t2": "............xx..",
+    "t3": "..............xx"
+   }
+  },
+  {
+   "style": "Fills",
    "nom": "Fill sur le 4",
    "niveau": 2,
    "tempo": 75,
@@ -688,6 +1089,39 @@
     "hh": "..x.x.x.x.x.x.x.x.x.x.x.x.x.....",
     "sn": "....x.......x.......x.......xxxx",
     "bd": "x.......x.......x.......x......."
+   }
+  },
+  {
+   "style": "Fills",
+   "nom": "Fill d'un temps sur les toms",
+   "niveau": 2,
+   "tempo": 60,
+   "pas": 4,
+   "mesures": 2,
+   "texte": "Une mesure et trois temps de groove, puis caisse claire, tom 1 et tom basse en doubles sur le 4.",
+   "voix": {
+    "hh": "x.x.x.x.x.x.x.x.x.x.x.x.x.x.....",
+    "bd": "x.x.....x.....x.x.......x.......",
+    "sn": "....a.......a.......a.......ax..",
+    "t1": "..............................x.",
+    "t3": "...............................x"
+   }
+  },
+  {
+   "style": "Fills",
+   "nom": "Descente sur deux temps",
+   "niveau": 2,
+   "tempo": 60,
+   "pas": 4,
+   "mesures": 2,
+   "texte": "Deux temps de doubles, deux coups par élément : caisse claire, tom 1, tom 2, tom basse.",
+   "voix": {
+    "hh": "x.x.x.x.x.x.x.x.x.x.x.x.........",
+    "bd": "x.x.....x.....x.x...............",
+    "sn": "....a.......a.......a...ax......",
+    "t1": "..........................xx....",
+    "t2": "............................xx..",
+    "t3": "..............................xx"
    }
   },
   {
@@ -726,57 +1160,6 @@
   },
   {
    "style": "Fills",
-   "nom": "Fill en croches sur les toms",
-   "niveau": 2,
-   "tempo": 80,
-   "pas": 2,
-   "mesures": 2,
-   "texte": "Caisse claire, tom 1, tom 2, tom basse sur les temps 3 et 4.",
-   "voix": {
-    "cr": "x...............",
-    "hh": ".xxxxxxxxxxx....",
-    "sn": "..x...x...x.x...",
-    "t1": ".............x..",
-    "t2": "..............x.",
-    "t3": "...............x",
-    "bd": "x...x...x......."
-   }
-  },
-  {
-   "style": "Fills",
-   "nom": "Fill d'un temps sur les toms",
-   "niveau": 2,
-   "tempo": 60,
-   "pas": 4,
-   "mesures": 2,
-   "texte": "Une mesure et trois temps de groove, puis caisse claire, tom 1 et tom basse en doubles sur le 4.",
-   "voix": {
-    "hh": "x.x.x.x.x.x.x.x.x.x.x.x.x.x.....",
-    "bd": "x.x.....x.....x.x.......x.......",
-    "sn": "....a.......a.......a.......ax..",
-    "t1": "..............................x.",
-    "t3": "...............................x"
-   }
-  },
-  {
-   "style": "Fills",
-   "nom": "Descente sur deux temps",
-   "niveau": 2,
-   "tempo": 60,
-   "pas": 4,
-   "mesures": 2,
-   "texte": "Deux temps de doubles, deux coups par élément : caisse claire, tom 1, tom 2, tom basse.",
-   "voix": {
-    "hh": "x.x.x.x.x.x.x.x.x.x.x.x.........",
-    "bd": "x.x.....x.....x.x...............",
-    "sn": "....a.......a.......a...ax......",
-    "t1": "..........................xx....",
-    "t2": "............................xx..",
-    "t3": "..............................xx"
-   }
-  },
-  {
-   "style": "Fills",
    "nom": "Remontée sur deux temps",
    "niveau": 3,
    "tempo": 60,
@@ -794,19 +1177,82 @@
   },
   {
    "style": "Fills",
-   "nom": "Fill en croches sur une mesure",
+   "nom": "Descente groupée en trois, trois, deux",
    "niveau": 3,
    "tempo": 60,
-   "pas": 2,
+   "pas": 4,
    "mesures": 2,
-   "texte": "Une mesure de groove, puis une mesure entière de fill en croches, deux coups par élément.",
+   "texte": "Joue trois doubles à la caisse claire, trois au tom 1 puis deux au tom basse. Garde huit doubles sur les deux temps.",
    "voix": {
-    "hh": "xxxxxxxx........",
-    "bd": "x...x...........",
-    "sn": "..a...a.ax......",
-    "t1": "..........xx....",
-    "t2": "............xx..",
-    "t3": "..............xx"
+    "hh": "x.x.x.x.x.x.x.x.x.x.x.x.........",
+    "bd": "x.x.....x.....x.x...............",
+    "sn": "....a.......a.......a...axx.....",
+    "t1": "...........................xxx..",
+    "t3": "..............................xx"
+   }
+  },
+  {
+   "style": "Fills",
+   "nom": "Descente groupée avec accents",
+   "niveau": 3,
+   "tempo": 60,
+   "pas": 4,
+   "mesures": 2,
+   "texte": "Accentue le premier coup de chaque groupe, sans changer le débit. Les autres frappes restent souples.",
+   "voix": {
+    "hh": "x.x.x.x.x.x.x.x.x.x.x.x.........",
+    "bd": "x.x.....x.....x.x...............",
+    "sn": "....a.......a.......a...axx.....",
+    "t1": "...........................axx..",
+    "t3": "..............................ax"
+   }
+  },
+  {
+   "style": "Fills",
+   "nom": "Descente groupée avec deux respirations",
+   "niveau": 3,
+   "tempo": 55,
+   "pas": 4,
+   "mesures": 2,
+   "texte": "Laisse vides la troisième et la sixième case du fill, sans décaler les accents. Compte « 1 e et a » sur chaque temps.",
+   "voix": {
+    "hh": "x.x.x.x.x.x.x.x.x.x.x.x.........",
+    "bd": "x.x.....x.....x.x...............",
+    "sn": "....a.......a.......a...ax......",
+    "t1": "...........................ax...",
+    "t3": "..............................ax"
+   }
+  },
+  {
+   "style": "Fills",
+   "nom": "Descente groupée, pied dans les espaces",
+   "niveau": 4,
+   "tempo": 55,
+   "pas": 4,
+   "mesures": 2,
+   "texte": "Joue la grosse caisse à la place des deux silences, sans frapper de fût au même instant. Garde la dernière paire au tom basse.",
+   "voix": {
+    "hh": "x.x.x.x.x.x.x.x.x.x.x.x.........",
+    "bd": "x.x.....x.....x.x.........x..x..",
+    "sn": "....a.......a.......a...ax......",
+    "t1": "...........................ax...",
+    "t3": "..............................ax"
+   }
+  },
+  {
+   "style": "Fills",
+   "nom": "Grande phrase de fûts et grosse caisse",
+   "niveau": 4,
+   "tempo": 55,
+   "pas": 4,
+   "mesures": 2,
+   "texte": "Joue deux fois la phrase de huit doubles en remplaçant les espaces par la grosse caisse. Reviens au groove sur le 1 sans accélérer.",
+   "voix": {
+    "hh": "x.x.x.x.x.x.x.x.................",
+    "bd": "x.x.....x.....x...x..x....x..x..",
+    "sn": "....a.......a...ax......ax......",
+    "t1": "...................ax......ax...",
+    "t3": "......................ax......ax"
    }
   }
  ]
