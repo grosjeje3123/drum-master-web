@@ -128,7 +128,7 @@
   {
    "style": "Rock",
    "nom": "Paires et relance du pied",
-   "niveau": 1,
+   "niveau": 2,
    "tempo": 60,
    "pas": 2,
    "mesures": 1,
@@ -142,7 +142,7 @@
   {
    "style": "Rock",
    "nom": "Relance, charleston en croches",
-   "niveau": 1,
+   "niveau": 2,
    "tempo": 60,
    "pas": 2,
    "mesures": 1,
@@ -468,7 +468,8 @@
     "hh": "axxxaxxxaxxxaxxx",
     "sn": "....x.......x...",
     "bd": "x.......x.x....."
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Doubles et pop",
@@ -658,7 +659,8 @@
     "hh": "x.x.x.x.x.x.x.x.",
     "sn": "....a..g....a...",
     "bd": "x.....x.x......."
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Funk",
@@ -672,7 +674,8 @@
     "hh": "x.x.x.x.x.x.x.x.",
     "sn": "....a.g..g..a...",
     "bd": "x.x.......x....."
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Funk",
@@ -686,7 +689,8 @@
     "hh": "x.x.x.x.x.x.x.x.",
     "sn": "..g.a..g..g.a...",
     "bd": "x.....x.x......."
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Funk",
@@ -700,7 +704,8 @@
     "hh": "x.x.x.x.x.x.x.x.",
     "sn": "....ag.g....ag.g",
     "bd": "x.....x.x......."
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Funk",
@@ -714,7 +719,8 @@
     "hh": "x.x.x.x.x.x.x.x.",
     "sn": "...ga.g....ga.g.",
     "bd": "x.....x.x......."
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Funk",
@@ -728,7 +734,8 @@
     "hh": "a.x.a.x.a.x.a.x.",
     "sn": "...ga.g....ga.g.",
     "bd": "x.....x.x......."
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Funk",
@@ -742,7 +749,8 @@
     "hh": "axxxaxxxaxxxaxxx",
     "sn": "...ga.g....ga.g.",
     "bd": "x.....x.x......."
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Funk",
@@ -756,7 +764,8 @@
     "hh": "axxxaxxxaxxxaxxxaxxxaxxxaxxxaxxx",
     "bd": "x.....x.x.......x.....x.x.......",
     "sn": "...ga.g....ga.g.....ag.g....ag.g"
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Funk",
@@ -770,7 +779,8 @@
     "hh": "xxxxxxxxxxxxxxxx",
     "sn": "....a..g.g..a..g",
     "bd": "x..x..x...x....."
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Syncopes et notes fantômes",
@@ -812,7 +822,8 @@
     "hh": "x.x.x.x.x.x.x.x.",
     "bd": "x.......x.......",
     "sn": "....a..g....a..g"
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Syncopes et notes fantômes",
@@ -826,7 +837,8 @@
     "hh": "x.x.x.x.x.x.x.x.",
     "bd": "x.x.....x.......",
     "sn": "...ga......ga..."
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Syncopes et notes fantômes",
@@ -840,7 +852,8 @@
     "hh": "x.x.x.x.x.x.x.x.",
     "bd": "x.....x.x.....x.",
     "sn": ".g..a....g..a..g"
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Syncopes et notes fantômes",
@@ -854,7 +867,8 @@
     "hh": "x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.",
     "bd": "x......xx.......x.x.......x.....",
     "sn": "...g..a.....a.......a......g..a."
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Shuffle et triolets",
@@ -938,7 +952,8 @@
     "hh": "x.xx.xx.xx.x",
     "bd": "x.....x.....",
     "sn": "...ag....ag."
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Shuffle et triolets",
@@ -1057,7 +1072,8 @@
     "bd": "x...x...........",
     "sn": "..x...x.x.x.x.x.",
     "t3": ".........x.a.x.a"
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Fills",
@@ -1205,7 +1221,8 @@
     "sn": "....a.......a.......a...axx.....",
     "t1": "...........................axx..",
     "t3": "..............................ax"
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Fills",
@@ -1221,7 +1238,8 @@
     "sn": "....a.......a.......a...ax......",
     "t1": "...........................ax...",
     "t3": "..............................ax"
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Fills",
@@ -1237,7 +1255,8 @@
     "sn": "....a.......a.......a...ax......",
     "t1": "...........................ax...",
     "t3": "..............................ax"
-   }
+   },
+   "nuances": true
   },
   {
    "style": "Fills",
@@ -1253,7 +1272,8 @@
     "sn": "....a.......a...ax......ax......",
     "t1": "...................ax......ax...",
     "t3": "......................ax......ax"
-   }
+   },
+   "nuances": true
   }
  ]
 }
