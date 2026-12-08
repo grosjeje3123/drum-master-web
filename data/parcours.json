@@ -368,7 +368,7 @@
 			"atelier": {
 				"vue": "baguettes",
 				"titre": "Plus de doigtés",
-				"detail": "En pratique libre : Stick control, à la première ligne à valider",
+				"detail": "En pratique libre : Mains et lecture, à la première ligne à valider",
 				"cible": "suite=1"
 			}
 		},
@@ -1462,7 +1462,7 @@
 			"atelier": {
 				"vue": "baguettes",
 				"titre": "Les doigtés en doubles croches",
-				"detail": "En pratique libre : Stick control, en doubles croches",
+				"detail": "En pratique libre : Mains et lecture, en doubles croches",
 				"cible": "sub=16&suite=1"
 			}
 		},
