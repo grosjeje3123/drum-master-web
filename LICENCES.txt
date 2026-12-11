@@ -11,6 +11,11 @@ Montserrat (police)
 Sons de batterie (kit Gretsch)
   Enregistrements de bigjoedrummer et shpira, licence CC0, voir sons/CREDITS.txt
 
+Instruments du groupe des morceaux (basse, guitare électrique, piano, orgue)
+  Collection Tonejs-Instruments de Nicholaus Brosowsky (https://github.com/nbrosowsky/tonejs-instruments),
+  enregistrements de Karoryfer Samples et de VSCO 2 Community Edition (Versilian Studios),
+  licence Creative Commons Attribution 3.0, notes modifiées : voir sons/CREDITS-banque.txt
+
 Scène de Drum Hero (hero/ : décor, batteur, public)
 Illustrations générées avec ChatGPT (OpenAI) à la demande de l'auteur de Drum Master, puis
 retouchées pour le jeu (détourage, recadrage, version « 16 bits »).

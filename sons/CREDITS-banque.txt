@@ -1,0 +1,20 @@
+Les instruments de la banque de morceaux
+========================================
+
+Notes de basse électrique (basse_<numéro MIDI>.pcm), de guitare électrique (guitare_<numéro MIDI>.pcm),
+de piano (piano_<numéro MIDI>.pcm) et d'orgue (orgue_<numéro MIDI>.pcm)
+Licence : Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/).
+
+- Collection « Tonejs-Instruments » de Nicholaus Brosowsky : https://github.com/nbrosowsky/tonejs-instruments
+- Enregistrements d'origine, d'après la collection :
+  basse et guitare électriques, Karoryfer Samples (https://www.karoryfer.com/karoryfer-samples) ;
+  piano et orgue, VSCO 2 Community Edition, Versilian Studios (http://vis.versilstudios.net/vsco-community.html).
+
+Modifiés : calés sur l'attaque, mis au même niveau, fondus à la fin et convertis en PCM 16 bits mono
+22,05 kHz sans en-tête. Basse raccourcie à 3 s, piano à 2,6 s, guitare à 3,4 s. Orgue : 0,5 s d'attaque puis
+une boucle de 1,6 s dont la fin est fondue dans le début. La guitare saturée est la même guitare, passée dans
+un ampli simulé par le moteur de lecture.
+
+Fabrication : outils/sons.py.
+
+La batterie (kick.pcm, snare.pcm…) est celle de Drum Master : domaine public (CC0), voir ses propres crédits.
