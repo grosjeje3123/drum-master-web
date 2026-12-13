@@ -40,16 +40,18 @@
 					"exercices": []
 				}
 			],
-			"atelier": {
-				"vue": "theorie",
-				"titre": "Toute la théorie",
-				"detail": "Aide-mémoire"
-			}
+			"ateliers": [
+				{
+					"vue": "theorie",
+					"titre": "Toute la théorie",
+					"detail": "Aide-mémoire"
+				}
+			]
 		},
 		{
 			"id": "frappe",
 			"titre": "La frappe",
-			"resume": "Le stick control à la caisse claire : des coups réguliers et deux mains égales. Puis un premier rythme, pour jouer tout de suite.",
+			"resume": "Le stick control à la caisse claire : des coups réguliers et deux mains égales, un premier rythme pour jouer tout de suite, puis le coup double.",
 			"lecons": [
 				{
 					"id": "f1",
@@ -166,11 +168,80 @@
 					"theorie": []
 				},
 				{
+					"id": "f5",
+					"titre": "Un premier rythme",
+					"texte": [
+						"Assez de caisse claire seule : voici déjà un vrai rythme de batterie, le plus simple qui soit. Tu l'étudieras en détail à l'étape 4 ; ici, le but est de jouer.",
+						"Trois rôles. Le pied droit joue la grosse caisse sur les temps 1 et 3. La main droite joue la charleston sur chaque temps, pied gauche appuyé sur la pédale pour la garder fermée. La main gauche joue la caisse claire sur les temps 2 et 4.",
+						"Monte le rythme un membre après l'autre, sans te presser : le pied seul, puis le pied et la main droite, puis les trois."
+					],
+					"exercices": [
+						{
+							"id": "f5a",
+							"titre": "La grosse caisse seule",
+							"consigne": "Pied droit seul : un coup sur chaque temps. La batte repart de la peau après le coup.",
+							"pas": 2,
+							"mesures": 1,
+							"voix": {
+								"bd": "x.x.x.x."
+							},
+							"mains": "",
+							"tempo": [
+								60,
+								80,
+								5
+							],
+							"valider": 4,
+							"tolerance": 60
+						},
+						{
+							"id": "f5b",
+							"titre": "Grosse caisse et charleston",
+							"consigne": "La main droite joue la charleston sur chaque temps ; le pied droit ne joue plus que sur 1 et 3.",
+							"pas": 2,
+							"mesures": 1,
+							"voix": {
+								"hh": "x.x.x.x.",
+								"bd": "x...x..."
+							},
+							"mains": "",
+							"tempo": [
+								60,
+								80,
+								5
+							],
+							"valider": 4,
+							"tolerance": 60
+						},
+						{
+							"id": "f5c",
+							"titre": "Le premier rythme, en noires",
+							"consigne": "On ajoute la caisse claire, main gauche, sur 2 et 4 : « boum, tchak, boum, tchak ».",
+							"pas": 2,
+							"mesures": 1,
+							"voix": {
+								"hh": "x.x.x.x.",
+								"sn": "..x...x.",
+								"bd": "x...x..."
+							},
+							"mains": "",
+							"tempo": [
+								60,
+								80,
+								5
+							],
+							"valider": 4,
+							"tolerance": 60
+						}
+					],
+					"theorie": []
+				},
+				{
 					"id": "f3",
 					"titre": "Le coup double",
 					"texte": [
 						"Deux coups de la même main, puis deux de l'autre. Le piège : le second coup, plus faible que le premier.",
-						"À tempo lent, ce sont deux vrais lancers du poignet, et la baguette remonte d'elle-même après chaque coup. Plus vite, on se servira de ce rebond pour enchaîner les deux coups d'un seul geste."
+						"À tempo lent, ce sont deux vrais lancers du poignet, et la baguette remonte d'elle-même après chaque coup. Plus vite, on se servira de ce rebond pour enchaîner les deux coups d'un seul geste : ce sera l'étape 6, en doubles croches."
 					],
 					"exercices": [
 						{
@@ -294,88 +365,21 @@
 						}
 					],
 					"theorie": []
-				},
-				{
-					"id": "f5",
-					"titre": "Un premier rythme",
-					"texte": [
-						"Assez de caisse claire seule : voici déjà un vrai rythme de batterie, le plus simple qui soit. Tu l'étudieras en détail à l'étape 4 ; ici, le but est de jouer.",
-						"Trois rôles. Le pied droit joue la grosse caisse sur les temps 1 et 3. La main droite joue la charleston sur chaque temps, pied gauche appuyé sur la pédale pour la garder fermée. La main gauche joue la caisse claire sur les temps 2 et 4.",
-						"Monte le rythme un membre après l'autre, sans te presser : le pied seul, puis le pied et la main droite, puis les trois."
-					],
-					"exercices": [
-						{
-							"id": "f5a",
-							"titre": "La grosse caisse seule",
-							"consigne": "Pied droit seul : un coup sur chaque temps. La batte repart de la peau après le coup.",
-							"pas": 2,
-							"mesures": 1,
-							"voix": {
-								"bd": "x.x.x.x."
-							},
-							"mains": "",
-							"tempo": [
-								60,
-								80,
-								5
-							],
-							"valider": 4,
-							"tolerance": 60
-						},
-						{
-							"id": "f5b",
-							"titre": "Grosse caisse et charleston",
-							"consigne": "La main droite joue la charleston sur chaque temps ; le pied droit ne joue plus que sur 1 et 3.",
-							"pas": 2,
-							"mesures": 1,
-							"voix": {
-								"hh": "x.x.x.x.",
-								"bd": "x...x..."
-							},
-							"mains": "",
-							"tempo": [
-								60,
-								80,
-								5
-							],
-							"valider": 4,
-							"tolerance": 60
-						},
-						{
-							"id": "f5c",
-							"titre": "Le premier rythme, en noires",
-							"consigne": "On ajoute la caisse claire, main gauche, sur 2 et 4 : « boum, tchak, boum, tchak ».",
-							"pas": 2,
-							"mesures": 1,
-							"voix": {
-								"hh": "x.x.x.x.",
-								"sn": "..x...x.",
-								"bd": "x...x..."
-							},
-							"mains": "",
-							"tempo": [
-								60,
-								80,
-								5
-							],
-							"valider": 4,
-							"tolerance": 60
-						}
-					],
-					"theorie": []
 				}
 			],
-			"atelier": {
-				"vue": "baguettes",
-				"titre": "Plus de doigtés",
-				"detail": "En pratique libre : Stick control, à la première ligne à valider",
-				"cible": "suite=1"
-			}
+			"ateliers": [
+				{
+					"vue": "baguettes",
+					"titre": "Plus de doigtés",
+					"detail": "En pratique libre : Stick control, à la première ligne à valider",
+					"cible": "suite=1"
+				}
+			]
 		},
 		{
 			"id": "e1",
 			"titre": "Lire et compter",
-			"resume": "Noires, croches et silences : lire la partition en comptant à voix haute.",
+			"resume": "Noires, croches, silences et premiers accents : lire la partition en comptant à voix haute.",
 			"lecons": [
 				{
 					"id": "e1l1",
@@ -508,15 +512,15 @@
 							"tolerance": 60
 						},
 						{
-							"id": "e1l3b",
-							"titre": "Demi-soupirs sur 2 et 4",
-							"consigne": "Sur 2 et 4, le demi-soupir prend la place du chiffre : compte « 2 » sans jouer et frappe sur le « et ».",
+							"id": "e1l3d",
+							"titre": "Un demi-soupir sur le 4",
+							"consigne": "Des croches, et sur le 4 le chiffre se tait : compte « 4 » sans jouer, la main gauche frappe le « et ».",
 							"pas": 2,
 							"mesures": 1,
 							"voix": {
-								"sn": "xx.xxx.x"
+								"sn": "xxxxxx.x"
 							},
-							"mains": "DG.GDG.G",
+							"mains": "DGDGDG.G",
 							"tempo": [
 								60,
 								85,
@@ -544,17 +548,75 @@
 							"tolerance": 60
 						}
 					]
+				},
+				{
+					"id": "e1l4",
+					"titre": "Premiers accents",
+					"texte": [
+						"Un accent est un coup plus fort que ses voisins, noté par un chevron au-dessus de la note. Le repère le plus simple pour le doser, c'est la hauteur : la baguette part de haut pour l'accent, de tout près de la peau pour les autres coups.",
+						"Le plus difficile n'est pas de jouer fort, c'est de jouer doux juste après. Après l'accent, retiens la baguette près de la peau au lieu de la laisser remonter.",
+						"À la batterie, l'appli écoute la force de chaque coup : les accents doivent sonner nettement plus fort que les autres. Au clavier ou à l'écran, seule la mise en place est jugée."
+					],
+					"exercices": [
+						{
+							"id": "e6l1a",
+							"titre": "Accent sur le temps",
+							"consigne": "Objectif : la main droite haute sur chaque clic, la gauche basse entre les clics.",
+							"pas": 2,
+							"mesures": 1,
+							"voix": {
+								"sn": "axaxaxax"
+							},
+							"mains": "DGDGDGDG",
+							"tempo": [
+								60,
+								90,
+								5
+							],
+							"valider": 4,
+							"tolerance": 60,
+							"nuances": true
+						},
+						{
+							"id": "e6l1b",
+							"titre": "Accent entre les temps",
+							"consigne": "Objectif : l'inverse. La gauche accentue les « et », la droite reste basse sur les clics.",
+							"pas": 2,
+							"mesures": 1,
+							"voix": {
+								"sn": "xaxaxaxa"
+							},
+							"mains": "DGDGDGDG",
+							"tempo": [
+								60,
+								90,
+								5
+							],
+							"valider": 4,
+							"tolerance": 60,
+							"nuances": true
+						}
+					],
+					"theorie": []
 				}
 			],
 			"revision": {
 				"morceau": "Premier concert",
 				"difficulte": "facile"
-			}
+			},
+			"ateliers": [
+				{
+					"vue": "baguettes",
+					"titre": "Lire en Stick control",
+					"detail": "En pratique libre : Lecture 1 à 3, rondes, silences et croches",
+					"cible": "lecture=1-3"
+				}
+			]
 		},
 		{
 			"id": "e2",
 			"titre": "Premier rythme",
-			"resume": "Charleston, caisse claire et grosse caisse ensemble : un membre à la fois.",
+			"resume": "Charleston, caisse claire et grosse caisse, un membre à la fois ; puis la ride, la crash, la charleston ouverte et la valse.",
 			"lecons": [
 				{
 					"id": "e2l1",
@@ -756,6 +818,77 @@
 					"theorie": []
 				},
 				{
+					"id": "e2l7",
+					"titre": "La ride",
+					"texte": [
+						"La ride est la grande cymbale, à droite au-dessus du tom basse. Elle donne le tempo comme la charleston, avec un son plus long et plus ouvert.",
+						"Frappe-la du bout de la baguette, entre le bord et le centre. La main droite y passe sans changer de geste ; le pied gauche reste appuyé sur la pédale, charleston fermée.",
+						"Faire sonner la charleston au pied pendant que la main est sur la ride viendra à l'étape 9."
+					],
+					"exercices": [
+						{
+							"id": "e2l7a",
+							"titre": "Croches à la ride",
+							"consigne": "Main droite seule, huit croches régulières : le son doit rester le même d'une croche à l'autre.",
+							"pas": 2,
+							"mesures": 1,
+							"voix": {
+								"rd": "xxxxxxxx"
+							},
+							"mains": "DDDDDDDD",
+							"tempo": [
+								60,
+								90,
+								5
+							],
+							"valider": 4,
+							"tolerance": 50
+						},
+						{
+							"id": "e2l7b",
+							"titre": "Le premier groove à la ride",
+							"consigne": "Le groove que tu connais, main droite sur la ride. Le pied gauche reste posé, charleston fermée.",
+							"pas": 2,
+							"mesures": 1,
+							"voix": {
+								"rd": "xxxxxxxx",
+								"sn": "..x...x.",
+								"bd": "x...x..."
+							},
+							"mains": "",
+							"tempo": [
+								60,
+								90,
+								5
+							],
+							"valider": 4,
+							"tolerance": 50
+						},
+						{
+							"id": "e2l7c",
+							"titre": "Charleston puis ride",
+							"consigne": "Une mesure à la charleston, une mesure à la ride : la main change de cymbale sur le 1 sans perdre une croche.",
+							"pas": 2,
+							"mesures": 2,
+							"voix": {
+								"hh": "xxxxxxxx........",
+								"rd": "........xxxxxxxx",
+								"sn": "..x...x...x...x.",
+								"bd": "x...x...x...x..."
+							},
+							"mains": "",
+							"tempo": [
+								60,
+								90,
+								5
+							],
+							"valider": 4,
+							"tolerance": 50
+						}
+					],
+					"theorie": []
+				},
+				{
 					"id": "e2l5",
 					"titre": "La crash sur le 1",
 					"texte": [
@@ -854,18 +987,110 @@
 						}
 					],
 					"theorie": []
+				},
+				{
+					"id": "e2l8",
+					"titre": "Deux et trois temps",
+					"texte": [
+						"Le chiffre du haut, au début de la portée, donne le nombre de temps par mesure. En 3/4, on compte « 1, 2, 3 » : trois noires remplissent la mesure, et le 1 revient plus vite. En 2/4, on compte « 1, 2 ».",
+						"Le 1 reste le temps fort, et le clic aigu le marque. À trois temps, des mains alternées changent de rôle à chaque mesure : la mesure suivante commence de l'autre main.",
+						"Pour finir, la valse, le plus connu des rythmes à trois temps : grosse caisse sur le 1, caisse claire sur 2 et 3."
+					],
+					"exercices": [
+						{
+							"id": "e2l8a",
+							"titre": "Noires à trois temps",
+							"consigne": "Une noire par clic, mains alternées, en comptant « 1, 2, 3 » : la deuxième mesure commence main gauche.",
+							"pas": 2,
+							"mesures": 2,
+							"voix": {
+								"sn": "x.x.x.x.x.x."
+							},
+							"mains": "D.G.D.G.D.G.",
+							"tempo": [
+								60,
+								90,
+								5
+							],
+							"valider": 4,
+							"tolerance": 50,
+							"temps": 3
+						},
+						{
+							"id": "e2l8b",
+							"titre": "Noire et croches à trois temps",
+							"consigne": "Une noire sur le 1, des croches sur 2 et 3 : lis la mesure d'un regard.",
+							"pas": 2,
+							"mesures": 1,
+							"voix": {
+								"sn": "x.xxxx"
+							},
+							"mains": "D.DGDG",
+							"tempo": [
+								60,
+								90,
+								5
+							],
+							"valider": 4,
+							"tolerance": 50,
+							"temps": 3
+						},
+						{
+							"id": "e2l8c",
+							"titre": "Noire et croches à deux temps",
+							"consigne": "Compte « 1, 2 » : une noire, deux croches, et la mesure revient deux fois plus vite.",
+							"pas": 2,
+							"mesures": 2,
+							"voix": {
+								"sn": "x.xxx.xx"
+							},
+							"mains": "D.DGD.DG",
+							"tempo": [
+								60,
+								90,
+								5
+							],
+							"valider": 4,
+							"tolerance": 50,
+							"temps": 2
+						},
+						{
+							"id": "e2l8d",
+							"titre": "La valse",
+							"consigne": "Charleston sur chaque temps, grosse caisse sur le 1, caisse claire sur 2 et 3 : « boum, tchak, tchak ».",
+							"pas": 2,
+							"mesures": 1,
+							"voix": {
+								"hh": "x.x.x.",
+								"sn": "..x.x.",
+								"bd": "x....."
+							},
+							"mains": "",
+							"tempo": [
+								60,
+								100,
+								5
+							],
+							"valider": 4,
+							"tolerance": 50,
+							"temps": 3
+						}
+					],
+					"theorie": []
 				}
 			],
 			"revision": {
 				"morceau": "Premier concert",
 				"difficulte": "moyen"
 			},
-			"atelier": {
-				"vue": "grooves",
-				"titre": "D'autres rythmes rock",
-				"detail": "En pratique libre : Grooves, style Rock",
-				"cible": "style=Rock"
-			}
+			"ateliers": [
+				{
+					"vue": "grooves",
+					"titre": "D'autres rythmes rock",
+					"detail": "En pratique libre : Grooves, style Rock",
+					"cible": "style=Rock"
+				}
+			]
 		},
 		{
 			"id": "e3",
@@ -1108,18 +1333,73 @@
 						}
 					],
 					"theorie": []
+				},
+				{
+					"id": "e3l4",
+					"titre": "Le contretemps",
+					"texte": [
+						"À l'étape 3, un seul « et » jouait sans son chiffre, à la fin de la mesure. Ici, le chiffre se tait deux fois par mesure, sur 2 et sur 4 : la note tombe pile entre deux clics.",
+						"Compte à voix haute et dis le chiffre muet un peu plus fort que les autres : c'est lui qui place la note suivante. Le piège : avancer la frappe sur le clic."
+					],
+					"exercices": [
+						{
+							"id": "e3l4a",
+							"titre": "Des croches au contretemps",
+							"consigne": "Une mesure de croches, puis la même sans les chiffres 2 et 4 : la main gauche garde sa place sur les « et ».",
+							"pas": 2,
+							"mesures": 2,
+							"voix": {
+								"sn": "xxxxxxxxxx.xxx.x"
+							},
+							"mains": "DGDGDGDGDG.GDG.G",
+							"tempo": [
+								60,
+								85,
+								5
+							],
+							"valider": 4,
+							"tolerance": 50
+						},
+						{
+							"id": "e1l3b",
+							"titre": "Demi-soupirs sur 2 et 4",
+							"consigne": "Sur 2 et 4, le demi-soupir prend la place du chiffre : compte « 2 » sans jouer et frappe sur le « et ».",
+							"pas": 2,
+							"mesures": 1,
+							"voix": {
+								"sn": "xx.xxx.x"
+							},
+							"mains": "DG.GDG.G",
+							"tempo": [
+								60,
+								85,
+								5
+							],
+							"valider": 4,
+							"tolerance": 50
+						}
+					],
+					"theorie": []
 				}
 			],
 			"revision": {
 				"morceau": "Premier concert",
 				"difficulte": "difficile"
 			},
-			"atelier": {
-				"vue": "grooves",
-				"titre": "Enchaîner un rythme et un break",
-				"detail": "En pratique libre : Grooves, style Rock, en phrase",
-				"cible": "style=Rock&forme=phrase"
-			}
+			"ateliers": [
+				{
+					"vue": "grooves",
+					"titre": "Enchaîner un rythme et un break",
+					"detail": "En pratique libre : Grooves, style Rock, en phrase",
+					"cible": "style=Rock&forme=phrase"
+				},
+				{
+					"vue": "grooves",
+					"titre": "Les grooves aux toms",
+					"detail": "En pratique libre : Grooves, style Toms",
+					"cible": "style=Toms"
+				}
+			]
 		},
 		{
 			"id": "e4",
@@ -1264,7 +1544,7 @@
 					"titre": "Doigtés en doubles croches",
 					"texte": [
 						"Les doigtés du stick control, à la vitesse des doubles croches. Le coup double (deux coups par main) et le paradiddle (droite, gauche, droite, droite, puis l'inverse) servent partout : dans les breaks, pour changer de fût sans croiser les bras.",
-						"Dans le paradiddle, la main qui mène change à chaque temps : c'est ce qui le rend si utile, et un peu déroutant au début. Dis le doigté à voix haute les premières fois."
+						"Dans le paradiddle, la main qui mène change à chaque temps : c'est ce qui le rend si utile, et un peu déroutant au début. Dis le doigté à voix haute les premières fois, et joue-le d'abord en croches avant de le doubler."
 					],
 					"exercices": [
 						{
@@ -1280,6 +1560,24 @@
 							"tempo": [
 								50,
 								75,
+								5
+							],
+							"valider": 4,
+							"tolerance": 40
+						},
+						{
+							"id": "e4l3c",
+							"titre": "Le paradiddle en croches",
+							"consigne": "Objectif : le doigté « D G D D, G D G G » à un débit confortable, en le disant à voix haute.",
+							"pas": 2,
+							"mesures": 1,
+							"voix": {
+								"sn": "xxxxxxxx"
+							},
+							"mains": "DGDDGDGG",
+							"tempo": [
+								60,
+								90,
 								5
 							],
 							"valider": 4,
@@ -1459,12 +1757,20 @@
 				"morceau": "Balade du soir",
 				"difficulte": "moyen"
 			},
-			"atelier": {
-				"vue": "baguettes",
-				"titre": "Les doigtés en doubles croches",
-				"detail": "En pratique libre : Stick control, en doubles croches",
-				"cible": "sub=16&suite=1"
-			}
+			"ateliers": [
+				{
+					"vue": "baguettes",
+					"titre": "Les doigtés en doubles croches",
+					"detail": "En pratique libre : Stick control, en doubles croches",
+					"cible": "sub=16&suite=1"
+				},
+				{
+					"vue": "baguettes",
+					"titre": "Lire les doubles croches",
+					"detail": "En pratique libre : Lecture 5",
+					"cible": "lecture=5"
+				}
+			]
 		},
 		{
 			"id": "e5",
@@ -1759,65 +2065,29 @@
 				"morceau": "Shuffle de la gare",
 				"difficulte": "moyen"
 			},
-			"atelier": {
-				"vue": "grooves",
-				"titre": "Les grooves ternaires",
-				"detail": "En pratique libre : Grooves, style Shuffle et triolets",
-				"cible": "style=Shuffle+et+triolets"
-			}
+			"ateliers": [
+				{
+					"vue": "grooves",
+					"titre": "Les grooves ternaires",
+					"detail": "En pratique libre : Grooves, style Shuffle et triolets",
+					"cible": "style=Shuffle+et+triolets"
+				}
+			]
 		},
 		{
 			"id": "e6",
-			"titre": "Nuances et indépendance",
-			"resume": "Jouer fort et doux dans la même mesure, puis libérer le pied gauche et la grosse caisse.",
+			"titre": "Nuances",
+			"resume": "Jouer fort et doux dans la même mesure : l'accent en doubles croches, puis la note fantôme.",
 			"lecons": [
 				{
 					"id": "e6l1",
-					"titre": "L'accent",
+					"titre": "Les accents en doubles croches",
 					"texte": [
-						"Un accent est un coup plus fort que ses voisins, noté par un chevron au-dessus de la note. Le repère le plus simple pour le doser, c'est la hauteur : la baguette part de haut pour l'accent, de tout près de la peau pour les autres coups.",
-						"Le plus difficile n'est pas de jouer fort, c'est de jouer doux juste après. Après l'accent, retiens la baguette près de la peau au lieu de la laisser remonter.",
+						"Tu connais l'accent depuis l'étape 3, en croches. En doubles croches, les coups bas sont deux fois plus nombreux et plus proches : la main qui vient d'accentuer doit redescendre tout de suite.",
+						"Garde le même repère : la baguette part de haut pour l'accent et reste à quelques centimètres de la peau pour les autres coups. Si les coups bas grossissent, ralentis.",
 						"À la batterie, l'appli écoute la force de chaque coup : les accents doivent sonner nettement plus fort que les autres. Au clavier ou à l'écran, seule la mise en place est jugée."
 					],
 					"exercices": [
-						{
-							"id": "e6l1a",
-							"titre": "Accent sur le temps",
-							"consigne": "Objectif : la main droite haute sur chaque clic, la gauche basse entre les clics.",
-							"pas": 2,
-							"mesures": 1,
-							"voix": {
-								"sn": "axaxaxax"
-							},
-							"mains": "DGDGDGDG",
-							"tempo": [
-								60,
-								90,
-								5
-							],
-							"valider": 4,
-							"tolerance": 40,
-							"nuances": true
-						},
-						{
-							"id": "e6l1b",
-							"titre": "Accent entre les temps",
-							"consigne": "Objectif : l'inverse. La gauche accentue les « et », la droite reste basse sur les clics.",
-							"pas": 2,
-							"mesures": 1,
-							"voix": {
-								"sn": "xaxaxaxa"
-							},
-							"mains": "DGDGDGDG",
-							"tempo": [
-								60,
-								90,
-								5
-							],
-							"valider": 4,
-							"tolerance": 40,
-							"nuances": true
-						},
 						{
 							"id": "e6l1c",
 							"titre": "Un accent sur quatre",
@@ -1949,7 +2219,32 @@
 						}
 					],
 					"theorie": []
+				}
+			],
+			"revision": {
+				"morceau": "Funk du dimanche",
+				"difficulte": "facile"
+			},
+			"ateliers": [
+				{
+					"vue": "grooves",
+					"titre": "Les grooves funk",
+					"detail": "En pratique libre : Grooves, style Funk",
+					"cible": "style=Funk"
 				},
+				{
+					"vue": "baguettes",
+					"titre": "Lire les accents",
+					"detail": "En pratique libre : Lecture 6, accents déplacés",
+					"cible": "lecture=6"
+				}
+			]
+		},
+		{
+			"id": "e7",
+			"titre": "Indépendance",
+			"resume": "Libérer le pied gauche et la grosse caisse : la charleston au pied, la ride avec le pied gauche, la grosse caisse syncopée.",
+			"lecons": [
 				{
 					"id": "e6l3",
 					"titre": "La charleston au pied",
@@ -2021,7 +2316,7 @@
 					"id": "e6l4",
 					"titre": "La ride et le pied gauche",
 					"texte": [
-						"Quand la main droite passe sur la ride, la charleston n'est plus jouée à la baguette : c'est le pied gauche qui la fait sonner. On le place le plus souvent sur 2 et 4, avec la caisse claire.",
+						"Tu joues la ride depuis l'étape 4, pied gauche posé. Ici, c'est le pied gauche qui fait sonner la charleston pendant que la main droite est sur la ride. On le place le plus souvent sur 2 et 4, avec la caisse claire.",
 						"Quatre membres, quatre rôles. Monte le groove un membre après l'autre, et ne passe au suivant que lorsque le précédent tourne tout seul."
 					],
 					"exercices": [
@@ -2166,12 +2461,14 @@
 				"morceau": "Funk du dimanche",
 				"difficulte": "moyen"
 			},
-			"atelier": {
-				"vue": "grooves",
-				"titre": "Les grooves funk",
-				"detail": "En pratique libre : Grooves, style Funk",
-				"cible": "style=Funk"
-			}
+			"ateliers": [
+				{
+					"vue": "grooves",
+					"titre": "Ride et pied gauche",
+					"detail": "En pratique libre : Grooves, style Ride et pied gauche",
+					"cible": "style=Ride+et+pied+gauche"
+				}
+			]
 		}
 	]
 }

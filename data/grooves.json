@@ -256,8 +256,23 @@
    }
   },
   {
-   "id": "g018",
+   "id": "g023",
    "style": "Rock",
+   "nom": "Deux ouvertures",
+   "niveau": 3,
+   "tempo": 60,
+   "pas": 4,
+   "mesures": 1,
+   "texte": "La charleston s'ouvre sur 1-et et sur 3-et : le pied gauche se relève, puis referme sur le temps suivant.",
+   "voix": {
+    "hh": "x.o.x.x.x.o.x.x.",
+    "bd": "x..x....x.......",
+    "sn": "....a.......a..."
+   }
+  },
+  {
+   "id": "g018",
+   "style": "Toms",
    "nom": "Tom basse en croches",
    "niveau": 2,
    "tempo": 80,
@@ -272,7 +287,7 @@
   },
   {
    "id": "g019",
-   "style": "Rock",
+   "style": "Toms",
    "nom": "Tom basse et charleston par demi-mesure",
    "niveau": 2,
    "tempo": 60,
@@ -288,7 +303,7 @@
   },
   {
    "id": "g020",
-   "style": "Rock",
+   "style": "Toms",
    "nom": "Tom basse et charleston en réponse",
    "niveau": 2,
    "tempo": 60,
@@ -304,7 +319,7 @@
   },
   {
    "id": "g021",
-   "style": "Rock",
+   "style": "Toms",
    "nom": "Crash puis tom 1",
    "niveau": 2,
    "tempo": 60,
@@ -322,7 +337,7 @@
   },
   {
    "id": "g022",
-   "style": "Rock",
+   "style": "Toms",
    "nom": "Fûts et cymbales sur deux mesures",
    "niveau": 3,
    "tempo": 60,
@@ -336,21 +351,6 @@
     "t1": ".x..............",
     "t3": "....xx..xxxx....",
     "hh": "..xx..xx....xxxx"
-   }
-  },
-  {
-   "id": "g023",
-   "style": "Rock",
-   "nom": "Deux ouvertures",
-   "niveau": 3,
-   "tempo": 60,
-   "pas": 4,
-   "mesures": 1,
-   "texte": "La charleston s'ouvre sur 1-et et sur 3-et : le pied gauche se relève, puis referme sur le temps suivant.",
-   "voix": {
-    "hh": "x.o.x.x.x.o.x.x.",
-    "bd": "x..x....x.......",
-    "sn": "....a.......a..."
    }
   },
   {
@@ -1006,22 +1006,6 @@
    }
   },
   {
-   "id": "g066",
-   "style": "Shuffle et triolets",
-   "nom": "Shuffle et fantômes",
-   "niveau": 3,
-   "tempo": 60,
-   "pas": 3,
-   "mesures": 1,
-   "texte": "Une note fantôme sur la note du milieu du triolet, juste après la caisse claire : c'est elle qui fait rouler le shuffle.",
-   "voix": {
-    "hh": "x.xx.xx.xx.x",
-    "bd": "x.....x.....",
-    "sn": "...ag....ag."
-   },
-   "nuances": true
-  },
-  {
    "id": "g067",
    "style": "Shuffle et triolets",
    "nom": "Croche pointée et double",
@@ -1050,6 +1034,22 @@
     "bd": "xxx...x.x...",
     "sn": "...a.....a.."
    }
+  },
+  {
+   "id": "g066",
+   "style": "Shuffle et triolets",
+   "nom": "Shuffle et fantômes",
+   "niveau": 3,
+   "tempo": 60,
+   "pas": 3,
+   "mesures": 1,
+   "texte": "Une note fantôme sur la note du milieu du triolet, juste après la caisse claire : c'est elle qui fait rouler le shuffle.",
+   "voix": {
+    "hh": "x.xx.xx.xx.x",
+    "bd": "x.....x.....",
+    "sn": "...ag....ag."
+   },
+   "nuances": true
   },
   {
    "id": "g069",
