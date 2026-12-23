@@ -608,8 +608,8 @@
 				{
 					"vue": "baguettes",
 					"titre": "Lire en Stick control",
-					"detail": "En pratique libre : Lecture 1 à 3, rondes, silences et croches",
-					"cible": "lecture=1-3"
+					"detail": "En pratique libre : Lecture 1 à 3, à quatre temps",
+					"cible": "lecture=1-3&temps=4"
 				}
 			]
 		},
